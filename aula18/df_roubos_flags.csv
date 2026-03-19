@@ -1,0 +1,147 @@
+cisp;regiao;munic;roubo_veiculo;flags
+17;Capital;Rio de Janeiro;7674;mais
+20;Capital;Rio de Janeiro;9033;mais
+21;Capital;Rio de Janeiro;19637;mais
+22;Capital;Rio de Janeiro;15106;mais
+23;Capital;Rio de Janeiro;10759;mais
+24;Capital;Rio de Janeiro;11897;mais
+25;Capital;Rio de Janeiro;10970;mais
+26;Capital;Rio de Janeiro;7765;mais
+27;Capital;Rio de Janeiro;27624;mais
+28;Capital;Rio de Janeiro;10960;mais
+29;Capital;Rio de Janeiro;16426;mais
+30;Capital;Rio de Janeiro;12695;mais
+31;Capital;Rio de Janeiro;14909;mais
+32;Capital;Rio de Janeiro;8454;mais
+33;Capital;Rio de Janeiro;17885;mais
+34;Capital;Rio de Janeiro;27331;mais
+35;Capital;Rio de Janeiro;19223;mais
+37;Capital;Rio de Janeiro;7359;mais
+38;Capital;Rio de Janeiro;19826;mais
+39;Capital;Rio de Janeiro;29167;mais
+40;Capital;Rio de Janeiro;19113;mais
+44;Capital;Rio de Janeiro;14696;mais
+52;Baixada Fluminense;Nova Iguaçu;15492;mais
+53;Baixada Fluminense;Mesquita;8466;mais
+54;Baixada Fluminense;Belford Roxo;24672;mais
+56;Baixada Fluminense;Nova Iguaçu;11859;mais
+57;Baixada Fluminense;Nilópolis;12461;mais
+58;Baixada Fluminense;Nova Iguaçu;16150;mais
+59;Baixada Fluminense;Duque de Caxias;37388;mais
+60;Baixada Fluminense;Duque de Caxias;20335;mais
+62;Baixada Fluminense;Duque de Caxias;9110;mais
+64;Baixada Fluminense;São João de Meriti;32479;mais
+72;Grande Niterói;São Gonçalo;14009;mais
+73;Grande Niterói;São Gonçalo;13907;mais
+74;Grande Niterói;São Gonçalo;18146;mais
+75;Grande Niterói;São Gonçalo;10026;mais
+78;Grande Niterói;Niterói;8527;mais
+1;Capital;Rio de Janeiro;573;menos
+4;Capital;Rio de Janeiro;2201;menos
+5;Capital;Rio de Janeiro;1365;menos
+6;Capital;Rio de Janeiro;4632;menos
+7;Capital;Rio de Janeiro;2016;menos
+9;Capital;Rio de Janeiro;4674;menos
+10;Capital;Rio de Janeiro;2942;menos
+12;Capital;Rio de Janeiro;321;menos
+13;Capital;Rio de Janeiro;312;menos
+14;Capital;Rio de Janeiro;1059;menos
+15;Capital;Rio de Janeiro;1257;menos
+16;Capital;Rio de Janeiro;5873;menos
+17;Capital;Rio de Janeiro;7674;menos
+18;Capital;Rio de Janeiro;7292;menos
+19;Capital;Rio de Janeiro;6863;menos
+20;Capital;Rio de Janeiro;9033;menos
+21;Capital;Rio de Janeiro;19637;menos
+22;Capital;Rio de Janeiro;15106;menos
+23;Capital;Rio de Janeiro;10759;menos
+24;Capital;Rio de Janeiro;11897;menos
+25;Capital;Rio de Janeiro;10970;menos
+26;Capital;Rio de Janeiro;7765;menos
+27;Capital;Rio de Janeiro;27624;menos
+28;Capital;Rio de Janeiro;10960;menos
+29;Capital;Rio de Janeiro;16426;menos
+30;Capital;Rio de Janeiro;12695;menos
+31;Capital;Rio de Janeiro;14909;menos
+32;Capital;Rio de Janeiro;8454;menos
+33;Capital;Rio de Janeiro;17885;menos
+34;Capital;Rio de Janeiro;27331;menos
+35;Capital;Rio de Janeiro;19223;menos
+36;Capital;Rio de Janeiro;5175;menos
+37;Capital;Rio de Janeiro;7359;menos
+38;Capital;Rio de Janeiro;19826;menos
+39;Capital;Rio de Janeiro;29167;menos
+40;Capital;Rio de Janeiro;19113;menos
+41;Capital;Rio de Janeiro;6413;menos
+42;Capital;Rio de Janeiro;3668;menos
+43;Capital;Rio de Janeiro;2099;menos
+44;Capital;Rio de Janeiro;14696;menos
+48;Baixada Fluminense;Seropédica;1951;menos
+50;Baixada Fluminense;Itaguaí;4039;menos
+51;Baixada Fluminense;Paracambi;344;menos
+52;Baixada Fluminense;Nova Iguaçu;15492;menos
+53;Baixada Fluminense;Mesquita;8466;menos
+54;Baixada Fluminense;Belford Roxo;24672;menos
+55;Baixada Fluminense;Queimados;2413;menos
+55;Baixada Fluminense;"Queimados;Japeri";109;menos
+56;Baixada Fluminense;Nova Iguaçu;11859;menos
+57;Baixada Fluminense;Nilópolis;12461;menos
+58;Baixada Fluminense;Nova Iguaçu;16150;menos
+59;Baixada Fluminense;Duque de Caxias;37388;menos
+60;Baixada Fluminense;Duque de Caxias;20335;menos
+61;Baixada Fluminense;Duque de Caxias;1933;menos
+62;Baixada Fluminense;Duque de Caxias;9110;menos
+63;Baixada Fluminense;Japeri;1172;menos
+64;Baixada Fluminense;São João de Meriti;32479;menos
+65;Baixada Fluminense;Magé;893;menos
+65;Baixada Fluminense;"Magé;Guapimirim";592;menos
+66;Baixada Fluminense;Magé;2748;menos
+67;Baixada Fluminense;Guapimirim;772;menos
+70;Interior;Tanguá;447;menos
+71;Interior;Itaboraí;6410;menos
+71;Interior;"Itaboraí;Tanguá";1722;menos
+72;Grande Niterói;São Gonçalo;14009;menos
+73;Grande Niterói;São Gonçalo;13907;menos
+74;Grande Niterói;São Gonçalo;18146;menos
+75;Grande Niterói;São Gonçalo;10026;menos
+76;Grande Niterói;Niterói;3342;menos
+77;Grande Niterói;Niterói;4133;menos
+78;Grande Niterói;Niterói;8527;menos
+79;Grande Niterói;Niterói;2963;menos
+81;Grande Niterói;Niterói;3261;menos
+82;Grande Niterói;Maricá;2760;menos
+88;Interior;Barra do Pirai;128;menos
+89;Interior;Resende;481;menos
+90;Interior;Barra Mansa;653;menos
+93;Interior;Volta Redonda;1032;menos
+94;Interior;Piraí;121;menos
+99;Interior;Itatiaia;103;menos
+105;Interior;Petrópolis;439;menos
+106;Interior;Petrópolis;173;menos
+108;Interior;"Comendador Levy Gasparian;Areal;Três Rios";267;menos
+109;Interior;Sapucaia;151;menos
+110;Interior;Teresópolis;313;menos
+118;Interior;Araruama;1294;menos
+119;Interior;Rio Bonito;786;menos
+120;Interior;Silva Jardim;244;menos
+121;Interior;Casimiro de Abreu;407;menos
+122;Interior;Conceição de Macabú;185;menos
+123;Interior;Macaé;3294;menos
+123;Interior;"Macaé;Quissamã;Carapebus";585;menos
+124;Interior;Saquarema;748;menos
+125;Interior;São Pedro da Aldeia;921;menos
+126;Interior;Cabo Frio;1402;menos
+126;Interior;"Cabo Frio;Arraial do Cabo";634;menos
+127;Interior;Armação dos Búzios;331;menos
+128;Interior;Rio das Ostras;1951;menos
+129;Interior;Iguaba Grande;311;menos
+130;Interior;"Quissamã;Carapebus";310;menos
+134;Interior;Campos dos Goytacazes;1897;menos
+145;Interior;São João da Barra;189;menos
+146;Interior;Campos dos Goytacazes;1242;menos
+147;Interior;São Francisco de Itabapoana;200;menos
+151;Interior;Nova Friburgo;268;menos
+159;Interior;Cachoeiras de Macacu;286;menos
+165;Interior;Mangaratiba;500;menos
+166;Interior;Angra dos Reis;970;menos
+167;Interior;Paraty;106;menos
